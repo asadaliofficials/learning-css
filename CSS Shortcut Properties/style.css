@@ -1,0 +1,119 @@
+h1{
+  background-color: crimson; 
+   /* font-style: oblique;
+  font-variant: small-caps;
+  font-weight: 900;
+  font-size: 50px;
+  line-height: 2;
+  font-family: sans-serif;  */
+  font: italic small-caps bold 50px/2 sans-serif; 
+}
+
+h1{
+  /* margin-top: 10px;
+  margin-bottom: 20px;
+  margin-right: 30px;
+  margin-left: 10px; */
+
+  /* margin: 10px; */
+
+  /* margin: 10px 20px; */
+
+  /* margin: 20px 90px 20px; */
+
+  margin: 20px 20px 20px 20px;
+
+}
+
+h1{
+  /* padding-top: 10px;
+  padding-bottom: 20px;
+  padding-right: 30px;*
+  padding-left: 10px;  
+
+  /* padding: 10px;
+
+  padding: 10px 20px; 
+
+   padding: 20px 90px 20px; */
+
+    padding: 20px 20px 20px 20px; 
+
+}
+
+
+div{
+  width: 200px;
+  height: 300px;
+  margin-left: 30px;
+   
+  /* background-color: crimson;
+  background-image: url("https://cdn.pixabay.com/photo/2017/06/08/16/34/banner-2384029_640.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain; */
+
+  background: crimson url("https://cdn.pixabay.com/photo/2017/06/08/16/34/banner-2384029_640.png") center/contain no-repeat;
+}
+
+
+div{
+  /* border-width: 2px;
+  border-color: black;
+  border-style: dashed; */
+
+  border: 2px dashed black;
+
+
+  /* border-top-left-radius: 50px;
+  border-bottom-right-radius: 50px;
+  border-top-right-radius: 10px;
+  border-bottom-left-radius: 10px; */
+
+  border-radius: 50px 10px 30px;
+
+
+
+
+  /* transition-property: all;
+  transition-duration: 1s;
+  transition-timing-function: ease-in-out;
+  transition-delay: .5s;
+  transition-behavior: normal; 
+  */
+
+  transition: all 1s ease-in-out;
+  
+  position: absolute;
+
+  /* animation-name: myAnime;
+  animation-duration: 2s;
+  animation-timing-function: ease-in-out;
+  animation-delay: .3s;
+  animation-fill-mode: forwards;
+  animation-iteration-count: infinite;
+  animation-direction: alternate-reverse; */
+  /* animation-play-state: paused; */
+  animation: myAnime 2s ease-in .3s infinite alternate;
+
+
+}
+
+
+
+div:hover{
+  /* transform:scale(1.1); */
+
+}
+
+
+@keyframes myAnime {
+  form{
+    transform: translate(0);
+  }
+  to{
+    transform: translate(75vw);
+    background-color: green;
+  }
+  
+}
