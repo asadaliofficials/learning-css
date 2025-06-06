@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Flex Shrink Example</title>
+		<style>
+			.container {
+				display: flex;
+				width: 500px;
+				border: 2px solid black;
+			}
+			.box {
+				width: 300px; /* Add fixed width */
+				padding: 20px;
+				color: white;
+				text-align: center;
+			}
+			.box1 {
+				background-color: red;
+				flex-shrink: 1; /* Uncomment */
+			}
+			.box2 {
+				background-color: green;
+				flex-shrink: 0; /* Uncomment */
+			}
+			.box3 {
+				background-color: blue;
+				flex-shrink: 3; /* Uncomment */
+			}
+		</style>
+	</head>
+	<body>
+		<div class="container">
+			<div class="box box1">
+				Box 1<br>
+				Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+			</div>
+			<div class="box box2">
+				Box 2<br>
+				Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+			</div>
+			<div class="box box3">
+				Box 3<br>
+				Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+			</div>
+		</div>
+	</body>
+</html>
