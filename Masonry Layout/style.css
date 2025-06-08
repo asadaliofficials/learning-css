@@ -1,0 +1,61 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: sans-serif;
+}
+.container {
+	columns: 300px;
+	padding: 10px; /* Add padding to ensure cards are not cut off */
+}
+.card {
+	margin: 10px;
+	background: red;
+	border-radius: 10px;
+	overflow: hidden; /* Ensure content does not overflow */
+}
+.card1 {
+	height: 350px;
+}
+.card2 {
+	height: 200px;
+}
+.card3 {
+	height: 300px;
+}
+.card4 {
+	height: 250px;
+}
+.card5 {
+	height: 150px;
+}
+.card6 {
+	height: 350px;
+}
+.card7 {
+	height: 175px;
+}
+.card8 {
+	height: 325px;
+}
+.card9 {
+	height: 225px;
+}
+.card10 {
+	height: 275px;
+}
+.card11 {
+	height: 200px;
+}
+.card12 {
+	height: 150px;
+}
+.card13 {
+	height: 300px;
+}
+.card14 {
+	height: 250px;
+}
+.card15 {
+	height: 175px;
+}
