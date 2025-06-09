@@ -1,0 +1,41 @@
+body {
+	display: grid;
+	grid-template-areas:
+		'heading'
+		'para'
+		'div';
+	grid-template-rows: auto auto 1fr;
+}
+h1 {
+	grid-area: heading;
+}
+p {
+	grid-area: para;
+}
+.container {
+	grid-area: div;
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+}
+.card {
+	margin: 10px;
+	padding: 10px;
+	border: 1px solid #ccc;
+	border-radius: 5px;
+	width: 100px;
+	height: 100px;
+}
+[class^='card'][class*='border'] {
+	border: 2px dotted orangered;
+}
+[class^='card'][class$='background']:not([class*='stop']) {
+	background-color: lightgreen;
+}
+[class^='card'][class*='border'][class*='blue'][class$='background'] {
+	border-color: blue;
+	background-color: lightgray;
+}
+[class^='card'][class*='hide'] {
+	display: none;
+}
