@@ -1,0 +1,56 @@
+<!-- the pseudo selectors works on conditions.... -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <style>
+   a:link{
+    color:green;
+   }
+   a:visited{
+    color:red;
+   }
+   a:hover{
+    color:blue;
+   }
+   a:active{
+    color:yellow;
+   }
+   /* a:focus{
+    color:orange;
+   } */
+
+   div p:nth-child(1){
+    color:purple;
+   }
+   p:last-child{
+    color: orangered;
+   }
+  </style>
+</head>
+<body>
+  <div>
+    <a href="https://www.google.com">Google</a>
+    <a href="www.html.com">html</a>
+    <a href="www.html.com">html</a>
+    <a href="www.html.com">html</a>
+  </div>
+
+  <div>
+    <p>hello</p>
+    <p>world</p>
+    <p>html</p>
+  </div>
+  <br><br><br><br><br>
+  <div>
+    <p>hello</p>
+    <p>world</p>
+    <p>html</p>
+  </div>
+</body>
+</html>
