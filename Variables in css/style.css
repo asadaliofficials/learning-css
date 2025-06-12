@@ -1,0 +1,41 @@
+body {
+  background-color: #333;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+:root {
+  /* --parent-color: orange; */
+  --child-color: green;
+}
+
+@property --parent-color {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: orangered;
+}
+.test {
+  /* --parent-color: 50px; */
+  --parent-color: white;
+}
+h1{
+  --parent-color: purple;
+  color: var(--parent-color);
+  background-color: var(--parent-color);
+}
+.parent {
+  width: 80%;
+  height: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--parent-color);
+}
+
+.child {
+  width: 60%;
+  height: 60%;
+  background-color: var(--child-color);
+}
